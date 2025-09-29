@@ -29,6 +29,7 @@ Här kan ni läsa på lite innan ni börjar: https://tanstack.com/query/v5/docs/
 - Använd PokéAPI endpoint: `https://pokeapi.co/api/v2/pokemon?limit=20`.
 - Skapa en funktion som hämtar datan och returnerar JSON.
 - Använd `useQuery` i din komponent för att anropa funktionen.
+- **Tips:** Ange en **query key** när du använder `useQuery`, t.ex. `["pokemon"]`.
 
 ---
 
@@ -44,7 +45,7 @@ Här kan ni läsa på lite innan ni börjar: https://tanstack.com/query/v5/docs/
 
 - Varje Pokémon i listan ska vara klickbar.
 - När man klickar, visa extra info om just den Pokémon (t.ex. höjd och vikt).
-- Använd en separat query för detaljhämtningen.
+- Använd en separat query för detaljhämtningen, med en egen query key t.ex. `["pokemon", id]`.
 
 ---
 
